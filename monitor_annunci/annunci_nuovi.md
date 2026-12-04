@@ -2,6 +2,10 @@
 
 Generato dal monitor. Tutti i dati sono **da verificare alla fonte** (data della verifica: quella dell'elenco).
 
+## 04/12/2026 23:52 UTC
+
+- [A Venezia c'è un luogo che mostra 4.000 anni di storia dell'umanità: Collecto, il museo della famiglia Ligabue](https://www.finestresullarte.info/viaggi/a-venezia-c-e-un-luogo-che-mostra-4000-anni-storia-umanita-collecto-museo-fondazione-ligabue) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
+
 ## 27/11/2026 14:59 UTC
 
 - [Sei secoli di Masaccio e ottant'anni dalla rinascita di Pisa: doppio appuntamento al Museo San Matteo](https://www.finestresullarte.info/attualita/sei-secoli-masaccio-ottant-anni-dalla-rinascita-di-pisa-doppio-appuntamento-san-matteo) - Finestre sull'Arte - pagina lavoro - Pisa/Versilia - Accoglienza, musei, turismo
