@@ -1,9 +1,9 @@
 {
  "errori": {
-  "Comune di Lucca (esplora bandi e avvisi)": 0,
+  "Comune di Lucca (esplora bandi e avvisi)": 1,
   "Finestre sull'Arte - pagina lavoro": 0,
   "Lucca Crea (esplora pagina lavoro)": 0,
-  "Turismo Lucca (esplora pagina lavoro)": 0
+  "Turismo Lucca (esplora pagina lavoro)": 1
  },
  "fonti_inizializzate": [
   "Finestre sull'Arte - pagina lavoro",
@@ -11,7 +11,7 @@
   "Comune di Lucca (esplora bandi e avvisi)",
   "Turismo Lucca (esplora pagina lavoro)"
  ],
- "ultimo_controllo": "2026-12-03T08:58:43+00:00",
+ "ultimo_controllo": "2026-12-04T06:57:45+00:00",
  "visti": {
   "0d8771bd519cf78f": {
    "data": "2026-11-27",
