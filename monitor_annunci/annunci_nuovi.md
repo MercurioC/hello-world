@@ -2,6 +2,10 @@
 
 Generato dal monitor. Tutti i dati sono **da verificare alla fonte** (data della verifica: quella dell'elenco).
 
+## 13/12/2026 19:52 UTC
+
+- [Anversa, riapre il Museo Plantin-Moretus e per la prima volta si può visitare la cucina del](https://www.finestresullarte.info/musei/anversa-riapre-dopo-quattro-mesi-museo-plantin-moretus-prima-volta-cucina-700) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
+
 ## 04/12/2026 23:52 UTC
 
 - [A Venezia c'è un luogo che mostra 4.000 anni di storia dell'umanità: Collecto, il museo della famiglia Ligabue](https://www.finestresullarte.info/viaggi/a-venezia-c-e-un-luogo-che-mostra-4000-anni-storia-umanita-collecto-museo-fondazione-ligabue) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
