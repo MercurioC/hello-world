@@ -2,6 +2,12 @@
 
 Generato dal monitor. Tutti i dati sono **da verificare alla fonte** (data della verifica: quella dell'elenco).
 
+## 16/12/2026 15:56 UTC
+
+- [Il Museo della Ceramica di Cutrofiano (Lecce) cerca un direttore, ma l'incarico vale 250 euro al mese](https://www.finestresullarte.info/lavoro/museo-della-ceramica-di-cutrofiano-cerca-direttore-ma-incarico-vale-250-euro-al-mese) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
+- [Musei](https://www.finestresullarte.info/tag/musei.php) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
+- [Museo della Ceramica](https://www.finestresullarte.info/tag/museo-della-ceramica.php) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
+
 ## 13/12/2026 19:52 UTC
 
 - [Anversa, riapre il Museo Plantin-Moretus e per la prima volta si può visitare la cucina del](https://www.finestresullarte.info/musei/anversa-riapre-dopo-quattro-mesi-museo-plantin-moretus-prima-volta-cucina-700) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
