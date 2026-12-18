@@ -2,6 +2,10 @@
 
 Generato dal monitor. Tutti i dati sono **da verificare alla fonte** (data della verifica: quella dell'elenco).
 
+## 18/12/2026 18:04 UTC
+
+- [Sarsina ritrova il suo passato: il Museo Archeologico Nazionale si prepara al suo rilancio](https://www.finestresullarte.info/musei/sarsina-ritrova-il-suo-passato-museo-archeologico-nazionale-si-prepara-al-rilancio) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
+
 ## 16/12/2026 15:56 UTC
 
 - [Il Museo della Ceramica di Cutrofiano (Lecce) cerca un direttore, ma l'incarico vale 250 euro al mese](https://www.finestresullarte.info/lavoro/museo-della-ceramica-di-cutrofiano-cerca-direttore-ma-incarico-vale-250-euro-al-mese) - Finestre sull'Arte - pagina lavoro - altra zona / non indicata - Accoglienza, musei, turismo
